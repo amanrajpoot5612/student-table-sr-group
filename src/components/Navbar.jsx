@@ -18,7 +18,7 @@ const getInitials = (name) => {
   return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
 };
 
-const Navbar = ({ userName = "Dr. Sarah Mitchell" }) => {
+const Navbar = ({ userName = "Dr. Aman Rajput" }) => {
   return (
     <AppBar position="static" color="default" elevation={0} sx={{ borderBottom: 1, borderColor: "divider" }}>
       <Toolbar sx={{ justifyContent: "space-between", gap: 2, flexWrap: "wrap" }}>
